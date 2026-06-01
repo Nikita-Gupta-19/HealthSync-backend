@@ -2,6 +2,8 @@
 
 HealthSync is a comprehensive, full-stack AI-powered health monitoring and intelligence application. It features automated patient health tracking, gamified achievement rewards, machine-learning-based disease prediction, and advanced medical report parsing.
 
+Live Demo : https://react-project-228a5.web.app
+
 ---
 
 ## 🚀 Key Features
